@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ejemplo con todas las etiquetas HTML5">
+  <title>Todas las Etiquetas HTML5</title>
+
+  <base href="https://www.ejemplo.com/">
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    body { font-family: Arial, sans-serif; background: #fafafa; color: #222; margin: 20px; }
+    section { margin-bottom: 2em; border: 1px solid #ccc; padding: 10px; }
+    h2 { border-bottom: 1px solid #ddd; }
+  </style>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      console.log("Documento cargado");
+    });
+  </script>
+</head>
+
+<body>
+  <header>
+    <h1>Todas las Etiquetas HTML5</h1>
+    <nav>
+      <ul>
+        <li><a href="#texto">Texto</a></li>
+        <li><a href="#multimedia">Multimedia</a></li>
+        <li><a href="#formularios">Formularios</a></li>
+        <li><a href="#tablas">Tablas</a></li>
+        <li><a href="#estructurales">Estructurales</a></li>
+        <li><a href="#otros">Otros</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECCIÓN DE TEXTO -->
+    <section id="texto">
+      <h2>Etiquetas de texto</h2>
+      <p>Texto normal con <b>negrita</b>, <strong>fuerte</strong>, <i>cursiva</i>, <em>énfasis</em>,
+      <u>subrayado</u>, <mark>marcado</mark>, <small>pequeño</small>, <del>eliminado</del>, <ins>insertado</ins>,
+      <sup>superíndice</sup> y <sub>subíndice</sub>.</p>
+
+      <blockquote cite="https://www.example.com">Esto es una cita.</blockquote>
+      <q>Esto es una cita corta.</q>
+      <abbr title="Lenguaje de Marcado de Hipertexto">HTML</abbr>
+      <cite>Referencia a una obra</cite>
+      <code>console.log("Hola Mundo");</code>
+      <pre>
+function saludo() {
+  console.log("Hola Mundo");
+}
+      </pre>
+      <kbd>Ctrl + S</kbd>
+      <samp>Salida de ejemplo</samp>
+      <var>x</var>
+      <address>Autor: Juan Pérez – contacto@ejemplo.com</address>
+      <hr>
+    </section>
+
+    <!-- MULTIMEDIA -->
+    <section id="multimedia">
+      <h2>Etiquetas Multimedia</h2>
+      <img src="imagen.jpg" alt="Ejemplo de imagen" width="200">
+      <figure>
+        <img src="foto.jpg" alt="Foto ejemplo">
+        <figcaption>Ejemplo de figura</figcaption>
+      </figure>
+
+      <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+
+      <video width="320" height="240" controls>
+        <source src="video.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+
+      <canvas id="miCanvas" width="100" height="100"></canvas>
+      <svg width="100" height="100">
+        <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red" />
+      </svg>
+    </section>
+
+    <!-- FORMULARIOS -->
+    <section id="formularios">
+      <h2>Etiquetas de Formularios</h2>
+      <form action="/enviar" method="post">
+        <fieldset>
+          <legend>Datos Personales</legend>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre">
+          <br>
+          <label for="email">Correo:</label>
+          <input type="email" id="email" name="email">
+          <br>
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje"></textarea>
+          <br>
+          <label>Sexo:</label>
+          <input type="radio" name="sexo" value="M"> M
+          <input type="radio" name="sexo" value="F"> F
+          <br>
+          <label>Aficiones:</label>
+          <input type="checkbox" name="aficiones" value="leer"> Leer
+          <input type="checkbox" name="aficiones" value="deporte"> Deporte
+          <br>
+          <select name="pais">
+            <optgroup label="América">
+              <option>Argentina</option>
+              <option>México</option>
+            </optgroup>
+            <optgroup label="Europa">
+              <option>España</option>
+              <option>Francia</option>
+            </optgroup>
+          </select>
+          <br>
+          <input type="color" value="#00ff00">
+          <input type="date">
+          <input type="file">
+          <input type="number" min="0" max="10">
+          <input type="range" min="0" max="100">
+          <input type="search">
+          <input type="tel">
+          <input type="url">
+          <input type="hidden" name="token" value="12345">
+          <br>
+          <button type="submit">Enviar</button>
+          <input type="reset" value="Restablecer">
+        </fieldset>
+      </form>
+      <output>Resultado</output>
+      <progress value="70" max="100"></progress>
+      <meter value="0.6">60%</meter>
+      <datalist id="opciones">
+        <option value="HTML">
+        <option value="CSS">
+        <option value="JavaScript">
+      </datalist>
+    </section>
+
+    <!-- TABLAS -->
+    <section id="tablas">
+      <h2>Etiquetas de Tablas</h2>
+      <table border="1">
+        <caption>Ejemplo de Tabla</caption>
+        <colgroup>
+          <col span="1" style="background:#eee">
+        </colgroup>
+        <thead>
+          <tr><th>Nombre</th><th>Edad</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Juan</td><td>30</td></tr>
+          <tr><td>Ana</td><td>25</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="2">Fin de tabla</td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- ESTRUCTURALES -->
+    <section id="estructurales">
+      <h2>Etiquetas Estructurales y de Organización</h2>
+      <article>
+        <header><h3>Artículo de ejemplo</h3></header>
+        <section><p>Sección dentro del artículo.</p></section>
+        <footer>Pie del artículo</footer>
+      </article>
+
+      <aside>
+        <p>Contenido lateral o complementario</p>
+      </aside>
+
+      <details open>
+        <summary>Ver más información</summary>
+        <p>Detalles adicionales.</p>
+      </details>
+
+      <dialog open>
+        <p>Esto es un diálogo.</p>
+        <button>OK</button>
+      </dialog>
+
+      <div>Contenedor genérico</div>
+      <span>Elemento en línea</span>
+      <template>
+        <p>Plantilla invisible.</p>
+      </template>
+    </section>
+
+    <!-- OTROS -->
+    <section id="otros">
+      <h2>Otras etiquetas</h2>
+      <time datetime="2025-11-03">3 de noviembre de 2025</time>
+      <data value="12345">Código interno</data>
+      <bdi>Texto aislado RTL</bdi>
+      <bdo dir="rtl">Texto invertido</bdo>
+      <wbr> <!-- Word break opportunity -->
+      <noscript>Tu navegador no soporta JavaScript.</noscript>
+      <script type="application/json">
+        { "mensaje": "Hola mundo" }
+      </script>
+      <iframe src="https://example.com" width="300" height="200"></iframe>
+      <object data="archivo.pdf" type="application/pdf" width="300" height="200"></object>
+      <embed src="animacion.swf">
+      <map name="mapa">
+        <area shape="rect" coords="34,44,270,350" href="enlace.html" alt="Área">
+      </map>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ejemplo de HTML Completo</p>
+  </footer>
+</body>
+</html>
